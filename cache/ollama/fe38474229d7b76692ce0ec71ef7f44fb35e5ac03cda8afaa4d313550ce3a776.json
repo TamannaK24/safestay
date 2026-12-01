@@ -1,0 +1,42 @@
+{
+  "retrieved_at": "2026-12-01T19:42:51.369586+00:00",
+  "model": "llama3.2:3b",
+  "request": {
+    "model": "llama3.2:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Return valid JSON."
+      },
+      {
+        "role": "user",
+        "content": "Explain data aggregation using a JSON field called \"answer\"."
+      }
+    ],
+    "stream": false,
+    "format": "json",
+    "options": {
+      "temperature": 0,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    }
+  },
+  "response": {
+    "model": "llama3.2:3b",
+    "created_at": "2026-12-01T19:42:51.364319Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"aggregation\": \"data aggregation\", \"description\": \"Data aggregation is a process of combining multiple values into a single value, often used in data analysis and reporting.\", \"examples\": [\"sum\", \"average\", \"count\", \"max\", \"min\"], \"fields\": {\"answer\": {\"type\": \"string\", \"description\": \"The value to be aggregated.\"}}, \"methods\": {\"sum\": \"Calculates the sum of all values in the 'answer' field.\", \"average\": \"Calculates the average of all values in the 'answer' field.\", \"count\": \"Counts the number of values in the 'answer' field.\", \"max\": \"Returns the maximum value in the 'answer' field.\", \"min\": \"Returns the minimum value in the 'answer' field.\"}}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 23124113700,
+    "load_duration": 11633745200,
+    "prompt_eval_count": 47,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 816882000,
+    "eval_count": 162,
+    "eval_duration": 10569156000
+  },
+  "answer": "{\"aggregation\": \"data aggregation\", \"description\": \"Data aggregation is a process of combining multiple values into a single value, often used in data analysis and reporting.\", \"examples\": [\"sum\", \"average\", \"count\", \"max\", \"min\"], \"fields\": {\"answer\": {\"type\": \"string\", \"description\": \"The value to be aggregated.\"}}, \"methods\": {\"sum\": \"Calculates the sum of all values in the 'answer' field.\", \"average\": \"Calculates the average of all values in the 'answer' field.\", \"count\": \"Counts the number of values in the 'answer' field.\", \"max\": \"Returns the maximum value in the 'answer' field.\", \"min\": \"Returns the minimum value in the 'answer' field.\"}}"
+}

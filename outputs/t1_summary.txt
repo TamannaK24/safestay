@@ -1,0 +1,35 @@
+TASK 1: CHICAGO INCIDENT DATA
+Parquet files: 459
+Original records: 764131
+Duplicate removal: removed 0 records
+Remaining records: 764131
+Missing or invalid dates: removed 0 records
+Remaining records: 764131
+Invalid community areas: removed 1097 records
+Remaining records: 763034
+Missing or invalid coordinates: removed 9444 records
+Remaining records: 753590
+Coordinates outside Chicago boundaries: removed 2526 records
+Remaining records: 751064
+Community area coordinate mismatches: 17338
+Unmatched community area names: removed 0 records
+Remaining records: 751064
+
+Final clean records: 751064
+Total removed: 13067
+Number of neighbourhoods: 77
+Earliest date: 2022-01-01 00:00:00
+Latest date: 2024-12-31 23:58:00
+Monthly summary rows: 2772
+Sum of monthly incidents: 751064
+Validation passed
+
+CATEGORY MAPPING
+Persons: HOMICIDE, ASSAULT, BATTERY, CRIMINAL SEXUAL ASSAULT, CRIM SEXUAL ASSAULT, SEX OFFENSE, KIDNAPPING, ROBBERY, STALKING, HUMAN TRAFFICKING, OFFENSE INVOLVING CHILDREN
+Property: THEFT, BURGLARY, MOTOR VEHICLE THEFT, CRIMINAL DAMAGE, ARSON, DECEPTIVE PRACTICE, CRIMINAL TRESPASS
+Other: all remaining primary offence types
+
+SOURCE
+Chicago Crimes - 2001 to Present
+https://data.cityofchicago.org/resource/ijzp-q8t2.json
+Study period: 2022-2024

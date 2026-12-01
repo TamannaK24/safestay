@@ -1,0 +1,56 @@
+
+ERNIE_without_data
+========================================
+spearman_correlation: 0.8437322162865997
+top5_overlap: 3
+median_percentage_error: 43.99262757746803
+valid_neighbourhoods: 77
+coverage_pct: 100.0
+missing_count: 0
+invented_count: 0
+invalid_count: 0
+duplicate_count: 0
+actual_top5: ['Austin', 'Loop', 'Near North Side', 'Near West Side', 'South Shore']
+predicted_top5: ['Austin', 'Lake View', 'Loop', 'Near North Side', 'West Town']
+
+Llama_without_data
+========================================
+spearman_correlation: 0.5928941570307323
+top5_overlap: 1
+median_percentage_error: 50.76783245914677
+valid_neighbourhoods: 77
+coverage_pct: 100.0
+missing_count: 0
+invented_count: 0
+invalid_count: 0
+duplicate_count: 0
+actual_top5: ['Austin', 'Loop', 'Near North Side', 'Near West Side', 'South Shore']
+predicted_top5: ['Auburn Gresham', 'Chicago Lawn', 'Lincoln Park', 'Loop', 'Roseland']
+
+ERNIE_with_data
+========================================
+spearman_correlation: 0.9798162889235718
+top5_overlap: 5
+median_percentage_error: 0.11157946937763875
+valid_neighbourhoods: 77
+coverage_pct: 100.0
+missing_count: 0
+invented_count: 0
+invalid_count: 0
+duplicate_count: 0
+actual_top5: ['Austin', 'Loop', 'Near North Side', 'Near West Side', 'South Shore']
+predicted_top5: ['Austin', 'Loop', 'Near North Side', 'Near West Side', 'South Shore']
+
+Llama_with_data
+========================================
+spearman_correlation: 0.9349952417856252
+top5_overlap: 5
+median_percentage_error: 0.11411972196285862
+valid_neighbourhoods: 77
+coverage_pct: 100.0
+missing_count: 0
+invented_count: 0
+invalid_count: 0
+duplicate_count: 0
+actual_top5: ['Austin', 'Loop', 'Near North Side', 'Near West Side', 'South Shore']
+predicted_top5: ['Austin', 'Loop', 'Near North Side', 'Near West Side', 'South Shore']

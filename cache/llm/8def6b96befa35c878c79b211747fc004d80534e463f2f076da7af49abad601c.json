@@ -1,0 +1,73 @@
+{
+  "retrieved_at": "2026-12-01T19:26:14.218242+00:00",
+  "model": "baidu/ernie-5.5-flash-preview:free",
+  "request": {
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Answer briefly."
+      },
+      {
+        "role": "user",
+        "content": "What is the purpose of data aggregation?"
+      }
+    ],
+    "temperature": 0
+  },
+  "response": {
+    "id": "gen-1796153173-87kxNefLYFnpYGLiTQEx",
+    "object": "chat.completion",
+    "created": 1796153173,
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "Baidu",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Data aggregation summarizes and combines data from multiple sources into a more concise form. Its main purposes:\n\n- **Simplify analysis** \u2014 reduces large datasets into meaningful metrics (totals, averages, counts).\n- **Enable decision-making** \u2014 turns raw data into actionable insights.\n- **Improve performance** \u2014 querying aggregated data is faster than scanning raw records.\n- **Reveal patterns** \u2014 surfaces trends across groups (by time, region, category).\n- **Support reporting** \u2014 feeds dashboards, BI tools, and summaries.\n\nIn short: it transforms detailed data into higher-level information that's easier to understand and use.",
+          "refusal": null,
+          "reasoning": "The user is asking a simple, general knowledge question about data aggregation. No tools needed. I should answer briefly as instructed.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a simple, general knowledge question about data aggregation. No tools needed. I should answer briefly as instructed.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 148,
+      "total_tokens": 194,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "answer": "Data aggregation summarizes and combines data from multiple sources into a more concise form. Its main purposes:\n\n- **Simplify analysis** \u2014 reduces large datasets into meaningful metrics (totals, averages, counts).\n- **Enable decision-making** \u2014 turns raw data into actionable insights.\n- **Improve performance** \u2014 querying aggregated data is faster than scanning raw records.\n- **Reveal patterns** \u2014 surfaces trends across groups (by time, region, category).\n- **Support reporting** \u2014 feeds dashboards, BI tools, and summaries.\n\nIn short: it transforms detailed data into higher-level information that's easier to understand and use."
+}

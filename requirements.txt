@@ -1,0 +1,9 @@
+pyspark
+pandas
+numpy
+requests
+python-dotenv
+pyarrow
+streamlit
+scipy
+google-genai

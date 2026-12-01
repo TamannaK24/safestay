@@ -1,0 +1,1 @@
+{"retrieved_at": "2026-12-01T20:14:27.817473+00:00", "data": {"error": null, "result": {"chk_in": "2027-07-15", "chk_out": "2027-07-18", "currency": "USD", "rates": [{"code": "Agoda", "name": "Agoda.com", "rate": 548, "tax": null}, {"code": "BookingCom", "name": "Booking.com", "rate": 548, "tax": null}]}, "timestamp": 1796156065065}, "cached": false, "fallback": false}

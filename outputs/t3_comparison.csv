@@ -1,0 +1,309 @@
+neighbourhood,actual_avg,rating,estimated_incidents,percentage_error,model,model_id,condition
+Albany Park,199.17,4,375.0,88.28136767585481,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Archer Heights,86.81,2,125.0,43.99262757746803,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Armour Square,93.75,1,75.0,20.0,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Ashburn,182.64,3,275.0,50.56942619360492,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Auburn Gresham,546.31,4,480.0,12.137797221357829,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Austin,1032.61,5,875.0,15.26326493061271,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Avalon Park,96.08,2,140.0,45.71190674437969,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Avondale,182.39,4,350.0,91.89648555293604,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Belmont Cragin,379.75,4,500.0,31.66556945358789,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Beverly,74.94,2,100.0,33.44008540165466,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Bridgeport,132.78,3,200.0,50.625094140683835,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Brighton Park,183.64,3,275.0,49.74950991069485,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Burnside,26.94,1,60.0,122.71714922048997,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Calumet Heights,116.39,2,135.0,15.989346163759773,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Chatham,505.28,3,210.0,58.43888537048765,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Chicago Lawn,425.08,4,450.0,5.862425896301877,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Clearing,89.97,2,150.0,66.72224074691565,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Douglas,244.47,3,250.0,2.2620362416656445,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Dunning,136.89,3,250.0,82.6283877565929,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+East Garfield Park,327.53,4,415.0,26.705950599945055,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+East Side,108.42,2,175.0,61.40933407120457,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Edgewater,269.81,5,565.0,109.40661947296246,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Edison Park,22.53,1,60.0,166.3115845539281,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Englewood,415.39,4,465.0,11.942993331567928,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Forest Glen,46.22,1,45.0,2.639549978364342,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Fuller Park,56.92,2,190.0,233.80182712579054,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Gage Park,188.31,4,300.0,59.31177314003505,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Garfield Ridge,181.19,3,215.0,18.65997019703074,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Grand Boulevard,306.11,4,365.0,19.238182352749007,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Greater Grand Crossing,530.56,4,360.0,32.147165259348604,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Hegewisch,60.5,1,75.0,23.96694214876033,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Hermosa,121.36,2,190.0,56.55899802241265,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Humboldt Park,554.72,5,610.0,9.965387943466968,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Hyde Park,192.78,4,415.0,115.27129370266624,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Irving Park,224.58,4,480.0,113.7323002938819,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Jefferson Park,89.69,2,125.0,39.36893745122087,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Kenwood,164.39,3,240.0,45.99428189062596,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Lake View,528.11,5,835.0,58.11099960235556,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Lincoln Park,323.42,5,790.0,144.26442396883309,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Lincoln Square,172.22,4,415.0,140.97085123679017,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Logan Square,406.22,5,665.0,63.70439663236669,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Loop,717.89,5,1165.0,62.28112942094193,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Lower West Side,250.11,3,250.0,0.04398064851465901,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Mckinley Park,79.08,2,125.0,58.06777946383409,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Montclare,54.67,1,75.0,37.18675690506676,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Morgan Park,155.86,2,140.0,10.175798793789307,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Mount Greenwood,40.44,1,50.0,23.639960435212668,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Near North Side,911.47,5,1165.0,27.81550681865557,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Near South Side,217.44,4,415.0,90.85724797645328,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Near West Side,848.44,5,665.0,21.62085710244685,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+New City,340.56,2,165.0,51.55038759689923,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+North Center,116.06,3,250.0,115.40582457349646,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+North Lawndale,559.44,4,415.0,25.818675818675825,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+North Park,80.19,2,140.0,74.58535977054495,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Norwood Park,101.72,2,135.0,32.71726307510814,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Oakland,72.25,2,165.0,128.37370242214533,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Ohare,133.11,5,665.0,399.58680790323785,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Portage Park,268.69,4,460.0,71.20101231902936,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Pullman,87.44,2,165.0,88.70082342177493,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Riverdale,103.06,3,200.0,94.06171162429652,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Rogers Park,342.39,5,625.0,82.54037793159847,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Roseland,487.75,4,375.0,23.11635058944131,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+South Chicago,350.14,4,460.0,31.37602102016337,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+South Deering,157.86,2,140.0,11.313822374255677,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+South Lawndale,344.64,4,415.0,20.415506035283197,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+South Shore,706.94,4,500.0,29.272639827991064,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Uptown,356.56,5,665.0,86.50437514022884,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Washington Heights,254.53,3,215.0,15.530585785565554,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Washington Park,201.17,3,235.0,16.816622756872306,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+West Elsdon,82.69,2,135.0,63.2603700568388,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+West Englewood,391.97,4,480.0,22.45835140444421,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+West Garfield Park,321.44,4,375.0,16.66251866600299,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+West Lawn,147.28,2,150.0,1.8468223791417702,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+West Pullman,294.08,4,335.0,13.914581066376503,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+West Ridge,322.64,4,500.0,54.971485246714614,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+West Town,639.28,5,875.0,36.87273182330122,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Woodlawn,296.72,4,400.0,34.807225667295754,ERNIE,baidu/ernie-5.5-flash-preview:free,without_data
+Albany Park,199.17,4,250.0,25.520911783903205,Llama,llama3.2:3b,without_data
+Archer Heights,86.81,2,150.0,72.79115309296164,Llama,llama3.2:3b,without_data
+Armour Square,93.75,3,200.0,113.33333333333333,Llama,llama3.2:3b,without_data
+Ashburn,182.64,1,100.0,45.24748138414367,Llama,llama3.2:3b,without_data
+Auburn Gresham,546.31,5,350.0,35.93381047390675,Llama,llama3.2:3b,without_data
+Austin,1032.61,4,280.0,72.88424477779607,Llama,llama3.2:3b,without_data
+Avalon Park,96.08,3,220.0,128.9758534554538,Llama,llama3.2:3b,without_data
+Avondale,182.39,2,160.0,12.275892318657815,Llama,llama3.2:3b,without_data
+Belmont Cragin,379.75,4,260.0,31.5339038841343,Llama,llama3.2:3b,without_data
+Beverly,74.94,3,240.0,220.2562049639712,Llama,llama3.2:3b,without_data
+Bridgeport,132.78,4,270.0,103.34387708992318,Llama,llama3.2:3b,without_data
+Brighton Park,183.64,5,320.0,74.25397516880855,Llama,llama3.2:3b,without_data
+Burnside,26.94,2,140.0,419.67334818114324,Llama,llama3.2:3b,without_data
+Calumet Heights,116.39,3,230.0,97.6114786493685,Llama,llama3.2:3b,without_data
+Chatham,505.28,4,260.0,48.54338188727042,Llama,llama3.2:3b,without_data
+Chicago Lawn,425.08,5,330.0,22.367554342711955,Llama,llama3.2:3b,without_data
+Clearing,89.97,2,170.0,88.95187284650439,Llama,llama3.2:3b,without_data
+Douglas,244.47,1,90.0,63.185666953000364,Llama,llama3.2:3b,without_data
+Dunning,136.89,2,150.0,9.577032653955742,Llama,llama3.2:3b,without_data
+East Garfield Park,327.53,3,240.0,26.724269532561895,Llama,llama3.2:3b,without_data
+East Side,108.42,2,140.0,29.12746725696366,Llama,llama3.2:3b,without_data
+Edgewater,269.81,4,260.0,3.635891923946482,Llama,llama3.2:3b,without_data
+Edison Park,22.53,3,220.0,876.4758100310697,Llama,llama3.2:3b,without_data
+Englewood,415.39,5,310.0,25.371337778954718,Llama,llama3.2:3b,without_data
+Forest Glen,46.22,2,160.0,246.17048896581565,Llama,llama3.2:3b,without_data
+Fuller Park,56.92,3,230.0,304.075895994378,Llama,llama3.2:3b,without_data
+Gage Park,188.31,2,140.0,25.654505867983644,Llama,llama3.2:3b,without_data
+Garfield Ridge,181.19,3,240.0,32.457641150173856,Llama,llama3.2:3b,without_data
+Grand Boulevard,306.11,2,140.0,54.264806768808604,Llama,llama3.2:3b,without_data
+Greater Grand Crossing,530.56,4,260.0,50.99517490952955,Llama,llama3.2:3b,without_data
+Hegewisch,60.5,2,140.0,131.40495867768595,Llama,llama3.2:3b,without_data
+Hermosa,121.36,3,220.0,81.27883981542519,Llama,llama3.2:3b,without_data
+Humboldt Park,554.72,4,260.0,53.129506778194404,Llama,llama3.2:3b,without_data
+Hyde Park,192.78,4,280.0,45.243282498184456,Llama,llama3.2:3b,without_data
+Irving Park,224.58,3,240.0,6.866150146940951,Llama,llama3.2:3b,without_data
+Jefferson Park,89.69,4,260.0,189.88738989853942,Llama,llama3.2:3b,without_data
+Kenwood,164.39,3,230.0,39.91118681184988,Llama,llama3.2:3b,without_data
+Lake View,528.11,4,260.0,50.76783245914677,Llama,llama3.2:3b,without_data
+Lincoln Park,323.42,5,330.0,2.03450621482901,Llama,llama3.2:3b,without_data
+Lincoln Square,172.22,4,260.0,50.96968993148299,Llama,llama3.2:3b,without_data
+Logan Square,406.22,4,260.0,35.99527349711979,Llama,llama3.2:3b,without_data
+Loop,717.89,5,340.0,52.63898368830879,Llama,llama3.2:3b,without_data
+Lower West Side,250.11,4,260.0,3.9542601255447547,Llama,llama3.2:3b,without_data
+Mckinley Park,79.08,3,230.0,190.84471421345475,Llama,llama3.2:3b,without_data
+Montclare,54.67,2,140.0,156.0819462227913,Llama,llama3.2:3b,without_data
+Morgan Park,155.86,3,240.0,53.984344924932614,Llama,llama3.2:3b,without_data
+Mount Greenwood,40.44,2,140.0,246.19188921859546,Llama,llama3.2:3b,without_data
+Near North Side,911.47,4,260.0,71.47465083875498,Llama,llama3.2:3b,without_data
+Near South Side,217.44,4,260.0,19.57321559970567,Llama,llama3.2:3b,without_data
+Near West Side,848.44,4,260.0,69.3555230776484,Llama,llama3.2:3b,without_data
+New City,340.56,2,140.0,58.8912379610054,Llama,llama3.2:3b,without_data
+North Center,116.06,3,230.0,98.17335860761675,Llama,llama3.2:3b,without_data
+North Lawndale,559.44,5,310.0,44.587444587444594,Llama,llama3.2:3b,without_data
+North Park,80.19,3,240.0,199.28918817807707,Llama,llama3.2:3b,without_data
+Norwood Park,101.72,2,140.0,37.63271726307511,Llama,llama3.2:3b,without_data
+Oakland,72.25,3,230.0,218.33910034602076,Llama,llama3.2:3b,without_data
+Ohare,133.11,2,140.0,5.176170084892184,Llama,llama3.2:3b,without_data
+Portage Park,268.69,3,240.0,10.677732703115113,Llama,llama3.2:3b,without_data
+Pullman,87.44,5,320.0,265.9652333028363,Llama,llama3.2:3b,without_data
+Riverdale,103.06,4,260.0,152.28022511158548,Llama,llama3.2:3b,without_data
+Rogers Park,342.39,4,260.0,24.063202780455033,Llama,llama3.2:3b,without_data
+Roseland,487.75,5,330.0,32.342388518708354,Llama,llama3.2:3b,without_data
+South Chicago,350.14,4,260.0,25.743988119038097,Llama,llama3.2:3b,without_data
+South Deering,157.86,5,310.0,96.37653617129101,Llama,llama3.2:3b,without_data
+South Lawndale,344.64,5,310.0,10.051067780872792,Llama,llama3.2:3b,without_data
+South Shore,706.94,4,260.0,63.221772710555356,Llama,llama3.2:3b,without_data
+Uptown,356.56,4,260.0,27.080996185775184,Llama,llama3.2:3b,without_data
+Washington Heights,254.53,3,230.0,9.637370840372451,Llama,llama3.2:3b,without_data
+Washington Park,201.17,4,260.0,29.24392305015659,Llama,llama3.2:3b,without_data
+West Elsdon,82.69,2,140.0,69.30705042931432,Llama,llama3.2:3b,without_data
+West Englewood,391.97,5,310.0,20.912314717963117,Llama,llama3.2:3b,without_data
+West Garfield Park,321.44,3,240.0,25.33598805375809,Llama,llama3.2:3b,without_data
+West Lawn,147.28,2,140.0,4.942965779467682,Llama,llama3.2:3b,without_data
+West Pullman,294.08,3,230.0,21.789989118607178,Llama,llama3.2:3b,without_data
+West Ridge,322.64,3,240.0,25.613687081576984,Llama,llama3.2:3b,without_data
+West Town,639.28,4,260.0,59.329245401076214,Llama,llama3.2:3b,without_data
+Woodlawn,296.72,4,260.0,12.375303316257758,Llama,llama3.2:3b,without_data
+Albany Park,199.17,3,199.0,0.0853542200130479,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Archer Heights,86.81,1,87.0,0.2188687939177488,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Armour Square,93.75,2,94.0,0.26666666666666666,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Ashburn,182.64,3,183.0,0.19710906701709027,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Auburn Gresham,546.31,5,546.0,0.056744339294529746,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Austin,1032.61,5,1033.0,0.03776837334522231,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Avalon Park,96.08,2,96.0,0.08326394671107233,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Avondale,182.39,3,182.0,0.21382751247326412,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Belmont Cragin,379.75,4,380.0,0.06583278472679394,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Beverly,74.94,1,75.0,0.08006405124099583,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Bridgeport,132.78,2,133.0,0.16568760355475134,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Brighton Park,183.64,3,184.0,0.19603572206491707,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Burnside,26.94,1,27.0,0.22271714922048524,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Calumet Heights,116.39,2,116.0,0.3350803333619731,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Chatham,505.28,5,505.0,0.05541481950601107,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Chicago Lawn,425.08,5,425.0,0.01881998682600548,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Clearing,89.97,2,90.0,0.03334444814938439,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Douglas,244.47,3,244.0,0.19225262813433094,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Dunning,136.89,2,137.0,0.08035649061291085,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+East Garfield Park,327.53,4,328.0,0.14349830549874126,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+East Side,108.42,2,108.0,0.38738240177089256,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Edgewater,269.81,4,270.0,0.0704199251324998,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Edison Park,22.53,1,23.0,2.086107412339098,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Englewood,415.39,5,415.0,0.09388767182647303,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Forest Glen,46.22,1,46.0,0.47598442232799404,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Fuller Park,56.92,1,57.0,0.14054813773717198,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Gage Park,188.31,3,188.0,0.16462216557803744,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Garfield Ridge,181.19,3,181.0,0.10486229924388639,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Grand Boulevard,306.11,4,306.0,0.03593479468165484,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Greater Grand Crossing,530.56,5,531.0,0.08293124246080644,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Hegewisch,60.5,1,61.0,0.8264462809917356,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Hermosa,121.36,2,121.0,0.29663810151614983,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Humboldt Park,554.72,5,555.0,0.05047591577732419,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Hyde Park,192.78,3,193.0,0.11411972196285862,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Irving Park,224.58,3,225.0,0.1870157627571411,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Jefferson Park,89.69,1,90.0,0.34563496487903034,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Kenwood,164.39,3,164.0,0.2372407080722589,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Lake View,528.11,5,528.0,0.020828993959594335,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Lincoln Park,323.42,4,323.0,0.1298620988188782,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Lincoln Square,172.22,3,172.0,0.12774358378817727,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Logan Square,406.22,4,406.0,0.05415784550244382,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Loop,717.89,5,718.0,0.015322681747901995,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Lower West Side,250.11,3,250.0,0.04398064851465901,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Mckinley Park,79.08,1,79.0,0.10116337885685166,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Montclare,54.67,1,55.0,0.6036217303822906,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Morgan Park,155.86,2,156.0,0.08982420120620194,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Mount Greenwood,40.44,1,40.0,1.0880316518298658,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Near North Side,911.47,5,911.0,0.05156505425302284,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Near South Side,217.44,3,217.0,0.202354672553347,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Near West Side,848.44,5,848.0,0.051859884022447615,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+New City,340.56,4,341.0,0.12919896640826806,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+North Center,116.06,2,116.0,0.05169739789764111,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+North Lawndale,559.44,5,559.0,0.0786500786500884,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+North Park,80.19,1,80.0,0.23693727397430817,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Norwood Park,101.72,2,102.0,0.2752654345261513,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Oakland,72.25,1,72.0,0.34602076124567477,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Ohare,133.11,2,133.0,0.08263841935242554,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Portage Park,268.69,3,269.0,0.11537459525847715,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Pullman,87.44,1,87.0,0.5032021957913972,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Riverdale,103.06,2,103.0,0.05821851348729116,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Rogers Park,342.39,4,342.0,0.11390519582931347,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Roseland,487.75,5,488.0,0.05125576627370579,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+South Chicago,350.14,4,350.0,0.039984006397437134,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+South Deering,157.86,2,158.0,0.08868617762573569,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+South Lawndale,344.64,4,345.0,0.10445682451253877,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+South Shore,706.94,5,707.0,0.008487283220633354,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Uptown,356.56,4,357.0,0.12340139107022596,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Washington Heights,254.53,3,255.0,0.18465406828271672,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Washington Park,201.17,3,201.0,0.08450564199432693,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+West Elsdon,82.69,1,83.0,0.37489418309348443,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+West Englewood,391.97,4,392.0,0.007653646962770802,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+West Garfield Park,321.44,4,321.0,0.1368840219014428,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+West Lawn,147.28,2,147.0,0.19011406844106543,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+West Pullman,294.08,4,294.0,0.02720348204569644,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+West Ridge,322.64,4,323.0,0.11157946937763875,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+West Town,639.28,5,639.0,0.04379927418345212,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Woodlawn,296.72,4,297.0,0.09436505796709783,ERNIE,baidu/ernie-5.5-flash-preview:free,with_data
+Albany Park,199.17,1,199.0,0.0853542200130479,Llama,llama3.2:3b,with_data
+Archer Heights,86.81,2,87.0,0.2188687939177488,Llama,llama3.2:3b,with_data
+Armour Square,93.75,2,94.0,0.26666666666666666,Llama,llama3.2:3b,with_data
+Ashburn,182.64,3,183.0,0.19710906701709027,Llama,llama3.2:3b,with_data
+Auburn Gresham,546.31,5,546.0,0.056744339294529746,Llama,llama3.2:3b,with_data
+Austin,1032.61,5,1033.0,0.03776837334522231,Llama,llama3.2:3b,with_data
+Avalon Park,96.08,2,96.0,0.08326394671107233,Llama,llama3.2:3b,with_data
+Avondale,182.39,3,182.0,0.21382751247326412,Llama,llama3.2:3b,with_data
+Belmont Cragin,379.75,4,380.0,0.06583278472679394,Llama,llama3.2:3b,with_data
+Beverly,74.94,1,75.0,0.08006405124099583,Llama,llama3.2:3b,with_data
+Bridgeport,132.78,3,133.0,0.16568760355475134,Llama,llama3.2:3b,with_data
+Brighton Park,183.64,3,184.0,0.19603572206491707,Llama,llama3.2:3b,with_data
+Burnside,26.94,1,27.0,0.22271714922048524,Llama,llama3.2:3b,with_data
+Calumet Heights,116.39,3,116.0,0.3350803333619731,Llama,llama3.2:3b,with_data
+Chatham,505.28,5,505.0,0.05541481950601107,Llama,llama3.2:3b,with_data
+Chicago Lawn,425.08,4,425.0,0.01881998682600548,Llama,llama3.2:3b,with_data
+Clearing,89.97,2,90.0,0.03334444814938439,Llama,llama3.2:3b,with_data
+Douglas,244.47,3,244.0,0.19225262813433094,Llama,llama3.2:3b,with_data
+Dunning,136.89,2,137.0,0.08035649061291085,Llama,llama3.2:3b,with_data
+East Garfield Park,327.53,4,328.0,0.14349830549874126,Llama,llama3.2:3b,with_data
+East Side,108.42,2,108.0,0.38738240177089256,Llama,llama3.2:3b,with_data
+Edgewater,269.81,3,270.0,0.0704199251324998,Llama,llama3.2:3b,with_data
+Edison Park,22.53,1,22.0,2.3524189968930362,Llama,llama3.2:3b,with_data
+Englewood,415.39,4,415.0,0.09388767182647303,Llama,llama3.2:3b,with_data
+Forest Glen,46.22,1,46.0,0.47598442232799404,Llama,llama3.2:3b,with_data
+Fuller Park,56.92,1,57.0,0.14054813773717198,Llama,llama3.2:3b,with_data
+Gage Park,188.31,3,188.0,0.16462216557803744,Llama,llama3.2:3b,with_data
+Garfield Ridge,181.19,3,181.0,0.10486229924388639,Llama,llama3.2:3b,with_data
+Grand Boulevard,306.11,4,306.0,0.03593479468165484,Llama,llama3.2:3b,with_data
+Greater Grand Crossing,530.56,5,530.0,0.10554885404100299,Llama,llama3.2:3b,with_data
+Hegewisch,60.5,1,60.0,0.8264462809917356,Llama,llama3.2:3b,with_data
+Hermosa,121.36,2,121.0,0.29663810151614983,Llama,llama3.2:3b,with_data
+Humboldt Park,554.72,5,554.0,0.12979521199885116,Llama,llama3.2:3b,with_data
+Hyde Park,192.78,3,193.0,0.11411972196285862,Llama,llama3.2:3b,with_data
+Irving Park,224.58,3,224.0,0.2582598628551129,Llama,llama3.2:3b,with_data
+Jefferson Park,89.69,2,90.0,0.34563496487903034,Llama,llama3.2:3b,with_data
+Kenwood,164.39,2,164.0,0.2372407080722589,Llama,llama3.2:3b,with_data
+Lake View,528.11,4,528.0,0.020828993959594335,Llama,llama3.2:3b,with_data
+Lincoln Park,323.42,3,323.0,0.1298620988188782,Llama,llama3.2:3b,with_data
+Lincoln Square,172.22,2,172.0,0.12774358378817727,Llama,llama3.2:3b,with_data
+Logan Square,406.22,4,406.0,0.05415784550244382,Llama,llama3.2:3b,with_data
+Loop,717.89,5,718.0,0.015322681747901995,Llama,llama3.2:3b,with_data
+Lower West Side,250.11,3,250.0,0.04398064851465901,Llama,llama3.2:3b,with_data
+Mckinley Park,79.08,1,79.0,0.10116337885685166,Llama,llama3.2:3b,with_data
+Montclare,54.67,1,54.0,1.2255350283519328,Llama,llama3.2:3b,with_data
+Morgan Park,155.86,2,156.0,0.08982420120620194,Llama,llama3.2:3b,with_data
+Mount Greenwood,40.44,1,40.0,1.0880316518298658,Llama,llama3.2:3b,with_data
+Near North Side,911.47,4,911.0,0.05156505425302284,Llama,llama3.2:3b,with_data
+Near South Side,217.44,3,217.0,0.202354672553347,Llama,llama3.2:3b,with_data
+Near West Side,848.44,4,848.0,0.051859884022447615,Llama,llama3.2:3b,with_data
+New City,340.56,3,340.0,0.16443504815597904,Llama,llama3.2:3b,with_data
+North Center,116.06,2,116.0,0.05169739789764111,Llama,llama3.2:3b,with_data
+North Lawndale,559.44,4,559.0,0.0786500786500884,Llama,llama3.2:3b,with_data
+North Park,80.19,2,80.0,0.23693727397430817,Llama,llama3.2:3b,with_data
+Norwood Park,101.72,2,102.0,0.2752654345261513,Llama,llama3.2:3b,with_data
+Oakland,72.25,1,72.0,0.34602076124567477,Llama,llama3.2:3b,with_data
+Ohare,133.11,2,133.0,0.08263841935242554,Llama,llama3.2:3b,with_data
+Portage Park,268.69,3,268.0,0.2568015184785432,Llama,llama3.2:3b,with_data
+Pullman,87.44,2,87.0,0.5032021957913972,Llama,llama3.2:3b,with_data
+Riverdale,103.06,2,103.0,0.05821851348729116,Llama,llama3.2:3b,with_data
+Rogers Park,342.39,3,342.0,0.11390519582931347,Llama,llama3.2:3b,with_data
+Roseland,487.75,4,488.0,0.05125576627370579,Llama,llama3.2:3b,with_data
+South Chicago,350.14,4,350.0,0.039984006397437134,Llama,llama3.2:3b,with_data
+South Deering,157.86,3,158.0,0.08868617762573569,Llama,llama3.2:3b,with_data
+South Lawndale,344.64,4,344.0,0.1857010213556135,Llama,llama3.2:3b,with_data
+South Shore,706.94,5,707.0,0.008487283220633354,Llama,llama3.2:3b,with_data
+Uptown,356.56,4,357.0,0.12340139107022596,Llama,llama3.2:3b,with_data
+Washington Heights,254.53,3,254.0,0.20822692806349002,Llama,llama3.2:3b,with_data
+Washington Park,201.17,3,201.0,0.08450564199432693,Llama,llama3.2:3b,with_data
+West Elsdon,82.69,2,83.0,0.37489418309348443,Llama,llama3.2:3b,with_data
+West Englewood,391.97,4,392.0,0.007653646962770802,Llama,llama3.2:3b,with_data
+West Garfield Park,321.44,3,321.0,0.1368840219014428,Llama,llama3.2:3b,with_data
+West Lawn,147.28,2,147.0,0.19011406844106543,Llama,llama3.2:3b,with_data
+West Pullman,294.08,3,294.0,0.02720348204569644,Llama,llama3.2:3b,with_data
+West Ridge,322.64,3,323.0,0.11157946937763875,Llama,llama3.2:3b,with_data
+West Town,639.28,4,639.0,0.04379927418345212,Llama,llama3.2:3b,with_data
+Woodlawn,296.72,3,297.0,0.09436505796709783,Llama,llama3.2:3b,with_data
